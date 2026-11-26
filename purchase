@@ -1,0 +1,21 @@
+
+shoes = input("Enter shoes name: ")
+shoes_price = float(input("Enter shoes price: "))
+
+clothes = input("Enter clothes name: ")
+clothes_price = float(input("Enter clothes price: "))
+
+smartphone = input("Enter smartphone name: ")
+smartphone_price = float(input("Enter smartphone price: "))
+
+watch = input("Enter smart watch name: ")
+watch_price = float(input("Enter smart watch price: "))
+
+total = shoes_price + clothes_price + smartphone_price + watch_price
+
+print("\nPurchase Details")
+print(shoes, ":", shoes_price)
+print(clothes, ":", clothes_price)
+print(smartphone, ":", smartphone_price)
+print(watch, ":", watch_price)
+print("Total Purchase Amount: Rs.", total)
